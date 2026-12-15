@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贞洞俱乐部_首尔贞洞文化沙龙_贞洞历史与会员活动</title>
+<meta name="description" content="贞洞俱乐部是位于首尔德寿宫旁的百年文化沙龙品牌，提供贞洞历史导览、会员茶会、艺术展演与礼宾接待，全年举办主题沙龙与文化活动预约体验。">
+<meta name="keywords" content="贞洞俱乐部,首尔贞洞,贞洞文化沙龙,贞洞历史导览,首尔会员活动">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e3b43;
+  --brand-2:#14615c;
+  --brand-3:#1f8a7a;
+  --gold:#c49a4a;
+  --gold-soft:#e8d5a8;
+  --ink:#17252a;
+  --muted:#5d6f73;
+  --line:#dfe6e4;
+  --bg:#f4f7f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,59,67,.10);
+  --shadow-lg:0 18px 50px rgba(14,59,67,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand-3)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,3.4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.2vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{padding:clamp(48px,6vw,92px) 0;scroll-margin-top:76px}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:.5em}
+.lead{color:var(--muted);max-width:62ch}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;letter-spacing:.06em;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:#e3efec;color:var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.55rem .9rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.menu-btn:hover{background:var(--brand-2)}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b2f36 0%,#12464a 45%,#1a6b60 100%);
+  padding:clamp(64px,9vw,130px) 0 clamp(56px,7vw,100px);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 82% 18%,rgba(196,154,74,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero p{color:#d8e8e5}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--gold);color:#20180a}
+.btn-primary:hover{background:#d8ae5c;transform:translateY(-2px);box-shadow:0 12px 26px rgba(196,154,74,.35);color:#20180a}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);color:#fff}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--gold-soft)}
+.hero-stats div span{font-size:.82rem;color:#bcd4d0}
+/* generic grids */
+.grid{display:grid;gap:clamp(16px,2vw,26px)}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfdcd5}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#e6f2ef;color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem}
+.fact-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--muted)}
+.fact-list li::before{content:"◆";color:var(--gold);font-size:.7rem;line-height:1.9}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  display:grid;grid-template-columns:92px 1fr;gap:1.1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  transition:border-color .2s,transform .2s;
+}
+.timeline li:hover{border-color:var(--gold);transform:translateX(4px)}
+.timeline .year{font-weight:800;color:var(--brand);font-size:1.05rem;letter-spacing:.04em}
+.timeline .year small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;letter-spacing:.06em}
+.timeline h3{margin:0 0 .25em}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.event-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.event-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9e7}
+.event-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.event-card:hover .thumb img{transform:scale(1.06)}
+.event-body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;color:var(--brand-2);background:#e6f2ef;border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem}
+.meta{font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:.9rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.hidden{display:none !important}
+/* reviews */
+.review{position:relative}
+.quote{font-size:2.4rem;color:var(--gold-soft);line-height:1;font-family:Georgia,serif}
+.review p{font-size:.95rem;color:var(--muted)}
+.review .who{display:flex;align-items:center;gap:.75rem;margin-top:1rem}
+.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.who strong{display:block;font-size:.9rem}
+.who span{font-size:.78rem;color:var(--muted)}
+.actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.liked{background:#fdeaea;border-color:#e79a9a;color:#b63737}
+.mini.saved{background:#fdf6e3;border-color:var(--gold);color:#8a6a1f}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--gold);font-size:1.3rem;line-height:1;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* contact */
+.contact-box{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,3vw,44px);
+  background:linear-gradient(135deg,#0e3b43,#16565a);
+  color:#fff;border-radius:22px;padding:clamp(26px,4vw,52px);box-shadow:var(--shadow-lg);
+}
+.contact-box h2,.contact-box h3{color:#fff}
+.contact-box p{color:#cfe2df}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.75rem;font-size:.94rem;color:#d8e8e5}
+.contact-list strong{color:var(--gold-soft)}
+form.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+form.subscribe input{
+  flex:1 1 200px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;padding:.75rem 1.1rem;font-size:.92rem;font-family:inherit;
+}
+form.subscribe input::placeholder{color:#a9c6c2}
+form.subscribe input:focus{outline:none;border-color:var(--gold);background:rgba(255,255,255,.16)}
+.form-msg{font-size:.84rem;color:var(--gold-soft);min-height:1.4em;margin-top:.5rem}
+/* footer */
+footer.site{background:#0b2c32;color:#a8c2bf;padding:clamp(40px,5vw,64px) 0 26px;font-size:.9rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+footer.site a{color:#a8c2bf}
+footer.site a:hover{color:var(--gold-soft)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+/* to top + toast */
+.to-top{
+  position:fixed;right:clamp(14px,2vw,26px);bottom:clamp(14px,2vw,26px);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px)}
+.to-top:hover{background:var(--brand-3)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:90;
+  background:#0e3b43;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.contact-box{grid-template-columns:1fr}
+  .cols-4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .9rem}
+  .menu-btn{display:inline-flex}
+  .cols-3,.cols-2,.cols-4{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"贞洞俱乐部",
+      "alternateName":"Jeongdong Club",
+      "url":"https://www.jeongdongclub.example/",
+      "description":"贞洞俱乐部是位于首尔德寿宫旁的百年文化沙龙品牌，提供贞洞历史导览、会员茶会、艺术展演与礼宾接待。",
+      "foundingDate":"1918",
+      "address":{
+        "@type":"PostalAddress",
+        "streetAddress":"贞洞街 24 号",
+        "addressLocality":"首尔中区",
+        "addressCountry":"KR"
+      },
+      "email":"hello@jeongdongclub.example",
+      "telephone":"+82-2-0000-1918"
+    },
+    {
+      "@type":"WebSite",
+      "name":"贞洞俱乐部",
+      "url":"https://www.jeongdongclub.example/",
+      "inLanguage":"zh-CN",
+      "description":"贞洞俱乐部官方网站，介绍贞洞文化沙龙、会员活动、历史导览与预约方式。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="贞洞俱乐部 首页">
+      <span class="logo-mark" aria-hidden="true">贞</span>贞洞俱乐部
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于贞洞</a></li>
+        <li><a href="#timeline">百年年表</a></li>
+        <li><a href="#salon">沙龙活动</a></li>
+        <li><a href="#members">会员权益</a></li>
+        <li><a href="#voices">会员之声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Since 1918 · 首尔中区贞洞</span>
+      <h1>贞洞俱乐部：把百年贞洞的文化脉络，变成一场可以坐下来的沙龙</h1>
+      <p class="lead">在德寿宫石墙外的一条老街上，贞洞俱乐部以茶会、导览与小型展演接待来自各地的访客。这里的每一次聚会都围绕贞洞的历史与当下展开：一条街、一段石墙、几位讲者、一壶茶，构成一场安静的交流。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#salon">查看近期沙龙</a>
+        <a class="btn btn-ghost" href="#contact">预约到访</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1918</strong><span>创立年份</span></div>
+        <div><strong>320+</strong><span>年度活动场次</span></div>
+        <div><strong>12,000+</strong><span>累计会员</span></div>
+        <div><strong>4 类</strong><span>会员年卡方案</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=70" alt="贞洞俱乐部所在的古老街区石墙与街角，傍晚灯光点亮" loading="eager" width="1000" height="700">
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">关于贞洞俱乐部</span>
+        <h2>一座为交流而存在的俱乐部，也是一段街区记忆</h2>
+        <p>贞洞俱乐部的前身，是 1918 年设立在石墙边的一处小型读书会。当时的几位教师、医生与译员在这里交换报刊与见闻，把一间普通民居变成了城市知识生活的据点。一百多年之后，这处空间依旧保留着最初的定位：不以规模取胜，而以内容与人的质感取胜。</p>
+        <p>今天的贞洞俱乐部由三个部分组成：面向公众开放的文化沙龙、面向会员的定期茶会与礼宾服务，以及围绕贞洞街区的历史导览线路。我们相信，理解一座城市，最有效的方式是走进它的街道，听一个人讲清楚一条街为什么长成这样。</p>
+        <p>俱乐部的空间不大，座位有限，这也决定了每一场活动的密度。讲者与听众之间的距离被刻意缩短，问题可以随时提出，讨论常常延续到茶凉之后。</p>
+        <ul class="fact-list">
+          <li>活动性质：历史导览、文学茶会、建筑讲座、小型音乐会与手作工作坊</li>
+          <li>空间容量：主厅 42 座，东廊茶室 18 座，庭院 30 座（天气允许时开放）</li>
+          <li>语言支持：中文、韩语、英语三语现场翻译</li>
+          <li>预约方式：会员优先，公众场次提前两周放出名额</li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=70" alt="贞洞俱乐部主厅内的长木桌、茶具与旧书架，午后阳光落在桌面" loading="lazy" width="900" height="700">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">贞洞俱乐部做什么</span>
+    <h2>四条主线，构成一次完整的到访体验</h2>
+    <p class="lead">无论你只停留一个下午，还是计划长期参与，贞洞俱乐部的服务都可以拆开使用，也可以组合成一套完整的文化行程。</p>
+    <div class="grid cols-4" style="margin-top:2rem">
+      <article class="card">
+        <div class="icon" aria-hidden="true">壹</div>
+        <h3>贞洞历史导览</h3>
+        <p>由熟悉贞洞街区的研究者带队，沿德寿宫石墙、旧使馆群与贞洞第一教会步行约 90 分钟，讲解街区格局的由来与几次重要改造。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">贰</div>
+        <h3>会员茶会</h3>
+        <p>每月两场，主题涵盖诗歌、翻译、城市影像与器物收藏。茶会不设讲台，讲者与会员围桌而坐，交流从第一杯茶开始。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">叁</div>
+        <h3>小型展演</h3>
+        <p>东廊茶室定期举办弦乐四重奏、独唱与小型影像放映。演出时长控制在 70 分钟内，结束后安排与演奏者的简短交流。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">肆</div>
+        <h3>礼宾接待</h3>
+        <p>为来访团队提供行程编排、双语陪同与场地协调，把贞洞俱乐部的活动与周边街区的书店、咖啡馆、旧宅导览串联起来。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="wrap">
+    <span class="eyebrow">百年年表</span>
+    <h2>从读书会到文化沙龙，贞洞俱乐部的四个阶段</h2>
+    <p class="lead">我们把这段历程整理为四个阶段。每一阶段都对应着贞洞街区的一次变化，也对应着俱乐部自身角色的一次调整。</p>
+    <ol class="timeline" style="margin-top:2rem">
+      <li>
+        <span class="year">1918<small>起源</small></span>
+        <div>
+          <h3>石墙边的读书会</h3>
+          <p>最初只是每周一次的非正式聚会，参与者在民居中交换报纸与书籍，讨论内容以教育、医疗与译介为主。这一时期奠定了俱乐部“小而密”的交流传统。</p>
+        </div>
+      </li>
+      <li>
+        <span class="year">1954<small>成型</small></span>
+        <div>
+          <h3>正式登记为文化俱乐部</h3>
+          <p>战后恢复期，俱乐部迁入现址并完成登记，开始固定举办讲座与音乐会。主厅的长木桌与书架也在这段时间形成，沿用至今。</p>
+        </div>
+      </li>
+      <li>
+        <span class="year">1987<small>开放</small></span>
+        <div>
+          <h3>面向公众的导览线路</h3>
+          <p>随着贞洞街区受到更多关注，俱乐部推出首条公开历史导览线路，把街道本身作为讲述对象。此后导览成为俱乐部的年度固定项目。</p>
+        </div>
+      </li>
+      <li>
+        <span class="year">2018<small>当下</small></span>
+        <div>
+          <h3>百年纪念与多语服务</h3>
+          <p>百年之际，俱乐部完成空间整修，增设中文与英语双语服务，并扩大会员年卡方案。年度活动场次提升至三百余场，访客来源覆盖更多地区。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="salon" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">沙龙活动</span>
+    <h2>近期可预约的沙龙与导览</h2>
+    <p class="lead">以下场次按主题分类，点击标签筛选。名额以系统显示为准，会员可优先预约并享受席位保留服务。</p>
+    <div class="filter-bar" role="group" aria-label="活动主题筛选">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="history" type="button">历史导览</button>
+      <button class="chip" data-filter="literature" type="button">文学茶会</button>
+      <button class="chip" data-filter="music" type="button">小型展演</button>
+      <button class="chip" data-filter="craft" type="button">手作工作坊</button>
+    </div>
+    <p id="filterResult" aria-live="polite" style="font-size:.88rem;color:var(--muted);margin-bottom:1.2rem">共显示 6 场活动</p>
+    <div class="grid cols-3" id="eventGrid">
+      <article class="card event-card" data-cat="history">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=65" alt="贞洞街区石墙与旧使馆建筑立面，导览队伍沿途行进" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">历史导览</span>
+          <h3>石墙之内的百年：贞洞街区格局重读</h3>
+          <p>从德寿宫石墙出发，经旧使馆群到贞洞第一教会，讲解街区在近代的三次重要改造，以及这些改造如何影响今天的街道尺度。</p>
+          <div class="meta"><span>12月13日 周六 14:00</span><span>约 90 分钟</span></div>
+        </div>
+      </article>
+      <article class="card event-card" data-cat="literature">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=65" alt="贞洞俱乐部东廊茶室内的书架与热茶，会员围桌阅读" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">文学茶会</span>
+          <h3>译者的夜晚：一首诗如何在两种语言间安放</h3>
+          <p>三位译者围绕同一首诗歌的中韩英三种译本展开对读，谈谈韵律、留白与不可译之处，会员可现场朗读并参与讨论。</p>
+          <div class="meta"><span>12月20日 周六 19:00</span><span>东廊茶室</span></div>
+        </div>
+      </article>
+      <article class="card event-card" data-cat="music">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=65" alt="小型演奏厅内的弦乐四重奏现场，暖色灯光下的演奏者" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">小型展演</span>
+          <h3>四重奏的午后：从海顿到当代室内乐</h3>
+          <p>70 分钟室内乐演出，曲目跨越三个世纪。演出结束后演奏者留场，与会员交流排练方式与作品理解。</p>
+          <div class="meta"><span>1月10日 周六 15:30</span><span>主厅 42 座</span></div>
+        </div>
+      </article>
+      <article class="card event-card" data-cat="craft">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?auto=format&fit=crop&w=700&q=65" alt="手作工作坊桌面上的纸张、拓印工具与完成的作品" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">手作工作坊</span>
+          <h3>拓印一条街：把石墙纹理带回纸上</h3>
+          <p>在导师带领下完成一次街区速写与拓印，使用矿物颜料与手工纸，每人可带走两幅作品。适合零基础参与者。</p>
+          <div class="meta"><span>1月17日 周六 10:30</span><span>庭院 30 座</span></div>
+        </div>
+      </article>
+      <article class="card event-card" data-cat="history">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=700&q=65" alt="傍晚的贞洞老街，砖墙、路牌与街灯构成的街景" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">历史导览</span>
+          <h3>夜行贞洞：灯光亮起之后的街区面貌</h3>
+          <p>夜间限定线路，重点讲述街区的照明改造与旧建筑再利用。沿途设两处停留点，由研究者现场讲解立面细节。</p>
+          <div class="meta"><span>1月24日 周六 18:30</span><span>约 100 分钟</span></div>
+        </div>
+      </article>
+      <article class="card event-card" data-cat="literature">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=65" alt="茶会桌面上的手稿、钢笔与茶杯，窗外透入自然光" loading="lazy"></div>
+        <div class="event-body">
+          <span class="tag">文学茶会</span>
+          <h3>书房里的城市：写作与场所的关系</h3>
+          <p>两位写作者分享各自如何在城市的街巷中取材，讨论场所记忆如何进入散文与小说，并回应会员提交的写作片段。</p>
+          <div class="meta"><span>1月31日 周六 14:30</span><span>东廊茶室</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERS -->
+<section id="members">
+  <div class="wrap">
+    <span class="eyebrow">会员权益</span>
+    <h2>四种年卡方案，对应不同的参与频率</h2>
+    <p class="lead">贞洞俱乐部不设等级化的入场门槛，所有会员进入同一空间。方案的差别只在参与频次与礼宾服务的深度。</p>
+    <div class="grid cols-4" style="margin-top:2rem">
+      <article class="card">
+        <span class="tag">单人</span>
+        <h3>体验卡</h3>
+        <p>全年 4 场公开活动名额，含 1 次历史导览；可优先报名公众场次，不享席位保留。</p>
+        <p style="color:var(--brand);font-weight:700;margin-top:1rem">年度 28 万韩元</p>
+      </article>
+      <article class="card">
+        <span class="tag">单人</span>
+        <h3>常规卡</h3>
+        <p>全年 12 场活动名额，含 3 次导览与 2 场展演；活动前 48 小时可保留席位，含年度纪事册。</p>
+        <p style="color:var(--brand);font-weight:700;margin-top:1rem">年度 68 万韩元</p>
+      </article>
+      <article class="card">
+        <span class="tag">双人</span>
+        <h3>同行卡</h3>
+        <p>两位持卡人共享名额，全年合计 20 场；可携带一位访客参加公开茶会，并享礼宾行程编排一次。</p>
+        <p style="color:var(--brand);font-weight:700;margin-top:1rem">年度 118 万韩元</p>
+      </article>
+      <article class="card">
+        <span class="tag">团队</span>
+        <h3>机构卡</h3>
+        <p>面向机构与团队，含 6 次定制导览、2 场专场讲座与全年礼宾接待支持，双语陪同按需安排。</p>
+        <p style="color:var(--brand);font-weight:700;margin-top:1rem">年度 320 万韩元</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section id="voices" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">会员之声</span>
+    <h2>他们为什么选择贞洞俱乐部</h2>
+    <p class="lead">以下是会员与访客在参与活动后留下的反馈。每一条反馈都对应一场具体的活动，你可以点赞或收藏，页面会即时记录你的选择。</p>
+    <div class="grid cols-3" style="margin-top:2rem">
+      <article class="card review">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>第一次参加夜行导览，才知道原来这条街的立面细节有这么多可讲之处。讲解者不急着把信息倒完，会停下来等大家看完再继续，节奏很舒服。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=60" alt="会员金女士的肖像照片" loading="lazy">
+          <div><strong>金女士</strong><span>常规卡会员 · 2026 年 11 月</span></div>
+        </div>
+        <div class="actions">
+          <button class="mini like-btn" type="button" data-count="128">♥ 赞 <span>128</span></button>
+          <button class="mini save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card review">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>翻译茶会讨论得很细，尤其喜欢大家现场朗读的部分。作为外来访客，我原以为会听不懂，结果现场有中文翻译，交流很顺畅。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=60" alt="访客陈先生的肖像照片" loading="lazy">
+          <div><strong>陈先生</strong><span>访客 · 2026 年 11 月</span></div>
+        </div>
+        <div class="actions">
+          <button class="mini like-btn" type="button" data-count="96">♥ 赞 <span>96</span></button>
+          <button class="mini save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+      <article class="card review">
+        <span class="quote" aria-hidden="true">“</span>
+        <p>主厅只有四十几个座位，这是一个很大的优点。演奏完之后能直接和乐手聊天，问了很多排练上的事，比在音乐厅听完就散的体验好太多。</p>
+        <div class="who">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=60" alt="会员朴先生的肖像照片" loading="lazy">
+          <div><strong>朴先生</strong><span>同行卡会员 · 2026 年 10 月</span></div>
+        </div>
+        <div class="actions">
+          <button class="mini like-btn" type="button" data-count="154">♥ 赞 <span>154</span></button>
+          <button class="mini save-btn" type="button">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:900px">
+    <span class="eyebrow">常见问答</span>
+    <h2>到访贞洞俱乐部前，你可能想知道的事</h2>
+    <div style="margin-top:2rem">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">非会员可以参加贞洞俱乐部的活动吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。每个月会放出一定比例的公众名额，主要集中在历史导览与部分公开茶会。公众场次在活动前两周开放预约，满额后转为候补名单，如有取消会自动通知候补者。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">活动用什么语言进行？需要提前准备吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">常规活动以韩语主讲，中文与英语场次会单独标注。需要翻译的场次会安排现场口译，无需提前准备。建议携带外套，庭院场次在夜间温度较低。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">会员年卡可以转让或暂停吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">同行卡与机构卡可以指定使用人变更，每年一次。常规卡与体验卡不设转让，但可在报名期申请一次最长三个月的暂停，暂停期间席位保留权益顺延。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">导览线路会因天气调整吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">遇到降雨或高温预警，户外导览会改为室内讲座加庭院短途路线，时长不变。我们会在活动前一天通过报名渠道发送调整通知，费用不做减免但可改期至后续场次。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">团体到访需要提前多久预约？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议提前 30 天预约，以便协调讲者与场地。10 人以上团队可申请专场导览与礼宾接待组合服务，具体行程与费用由礼宾团队按人数和时段提供方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">活动结束后可以复制链接分享给朋友吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。在任一场次页面点击“复制链接”即可获得活动地址，链接会带上该场次信息。分享给朋友后，对方打开可直接查看时间与剩余名额。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-soft)">预约到访</span>
+        <h2>来贞洞坐一会儿</h2>
+        <p>无论是想参加一场导览，还是希望安排一次小型的团队到访，都可以通过以下方式联系我们。工作日 10:00 至 18:00 为回复时段，活动日前一天会发送到场提示。</p>
+        <ul class="contact-list">
+          <li><strong>地址：</strong>首尔中区贞洞街 24 号，德寿宫石墙外步行约 4 分钟</li>
+          <li><strong>电话：</strong>+82-2-0000-1918</li>
+          <li><strong>邮箱：</strong>hello@jeongdongclub.example</li>
+          <li><strong>开放时间：</strong>周二至周日 11:00 - 21:00，周一闭馆整理</li>
+        </ul>
+      </div>
+      <div>
+        <h3>订阅活动日历</h3>
+        <p>留下邮箱，我们会在每月初发送当月沙龙与导览安排，包含公众名额开放时间。</p>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>贞洞俱乐部</h3>
+        <p>位于首尔中区贞洞街的文化沙龙品牌，以历史导览、会员茶会、小型展演与礼宾接待，把贞洞街区的百年脉络呈现给每一位访客。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于贞洞</a></li>
+          <li><a href="#timeline">百年年表</a></li>
+          <li><a href="#salon">沙龙活动</a></li>
+          <li><a href="#members">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#salon">贞洞历史导览</a></li>
+          <li><a href="#salon">文学与翻译茶会</a></li>
+          <li><a href="#salon">小型室内乐展演</a></li>
+          <li><a href="#contact">团队礼宾接待</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>首尔中区贞洞街 24 号</li>
+          <li>+82-2-0000-1918</li>
+          <li>hello@jeongdongclub.example</li>
+          <li>周二至周日 11:00 - 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 贞洞俱乐部 Jeongdong Club. 保留所有权利。</span>
+      <span>关键词：贞洞俱乐部 · 首尔贞洞 · 贞洞文化沙龙</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='菜单';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#eventGrid .event-card');
+  var result=document.getElementById('filterResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter;
+      var n=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f);
+        card.classList.toggle('hidden',!show);
+        if(show)n++;
+      });
+      result.textContent='共显示 '+n+' 场活动';
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢你的反馈':'已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到你的活动列表':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* subscribe */
+  var form=document.getElementById('subscribeForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    msg.textContent='订阅成功，我们会把下个月的活动日历发送到 '+v;
+    form.reset();
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('已复制本页链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('已复制本页链接');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'贞洞俱乐部',url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制本页链接分享给朋友');
+    }
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
